@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@aws-sdk/client-ssm": "^3.759.0",
-    "@babel/core": "^7.26.9",
+    "@babel/core": "^7.29.6",
     "@babel/eslint-parser": "^7.26.8",
     "@babel/preset-react": "^7.26.3",
     "@cloudscape-design/jest-preset": "^2.0.42",
